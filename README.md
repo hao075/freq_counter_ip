@@ -1,6 +1,5 @@
 
 
-https://github.com/user-attachments/assets/0261dcab-dedd-499e-ba16-98adca218b18
 
 # Dự Án FPGA/SoC: Custom IP `freq_counter_ip` — Đo Tần Số Tín Hiệu Vào Trong Cửa Sổ 1 s (Tối Đa 50 MHz)
 
