@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/0261dcab-dedd-499e-ba16-98adca218b18
+
 # Dự Án FPGA/SoC: Custom IP `freq_counter_ip` — Đo Tần Số Tín Hiệu Vào Trong Cửa Sổ 1 s (Tối Đa 50 MHz)
 
 **Môn học:** Thiết kế hệ thống nhúng  
@@ -17,6 +21,10 @@
 - **Hiển thị:** Phần mềm C (bare-metal) trên MicroBlaze đọc kết quả qua AXI4-Lite tại địa chỉ `0x44A00000`, chuyển đổi đơn vị (Hz, kHz, MHz) và gửi lên máy tính qua UART (9600 baud, 8N1).
 
 ---
+
+https://github.com/user-attachments/assets/ae87bc33-77ae-4f4a-ba29-b3c271f10c0b
+
+
 
 ## 2. Cấu trúc thư mục
 
